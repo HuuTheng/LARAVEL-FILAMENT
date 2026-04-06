@@ -8,6 +8,9 @@
     "require": {
         "php": "^8.3",
         "filament/filament": "^5.4",
+        "filament/forms": "*",
+        "filament/support": "*",
+        "filament/tables": "*",
         "laravel/framework": "^13.0",
         "laravel/tinker": "^3.0"
     },
